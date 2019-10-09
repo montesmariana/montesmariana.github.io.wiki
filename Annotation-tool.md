@@ -7,7 +7,9 @@ On this page you can find some tips about the annotation process itself.
 ## Some basic terminology
 _items_: Are the types or lemmas you will be annotating. For instance, if you have to annotate instances of _heet_ (which could take forms such as _heet_ or _hete_), your item/lemma will be _heet_. Your items will be adjectives, verbs and nouns: at least 3 nouns, 4 adjectives and 4 verbs, plus one more noun, adjective or verb.
 
-_concordance line_ (voorbeeld): An instance of the item you are annotating, surrounded by 15 words/punctuation marks to the left or right (unless the limits or the file fall in between). The _target_ word, the item you have to annotate, will be highlighted in color and bold.
+_instance_: An individual occurrence of the item you are annotating.
+
+_concordance line_ (voorbeeld): A line including the instance of the item you are annotating (your _target_), plus 15 words/punctuation marks to the left or right (unless the limits or the file fall in between). The _target instance_ will be highlighted in color and bold.
 
 _sense labels_ (betekenislabels): Labels with definitions on which you click to assign a certain sense to the instance you are annotating.
 
@@ -21,7 +23,7 @@ Below each concordance line you have a group of buttons with labels on them. By 
 The sense of the target in context may fit more or less in the category of a sense label. If the sense of the target is a good fit with a sense, you can show that by assigning a high confidence level. If it fits with a sense but not properly, or you think you might need more context, or that you have to stretch that definition a bit, you may show that by assigning a low confidence level. You can also explain what bothers you in the answers section.
 
 ## I don't know what sense to assign.
-This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and send it to mariana.montes@kuleuven.be precising which types are giving you trouble).
+This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and send it to mariana.montes@kuleuven.be precising which item is giving you trouble).
 
 But if it happens only now and then, it's ok. Annotation is hard and definitions can't cover all of our language use, it's part of the task. Still, this could happen for a number of reasons and we would like to know what's on your mind when you click on "geen: Geen van bovenstaande". Keep in mind that the confidence rating still counts: the more certain you are that none of the previous sense labels apply, the higher rating you should give.
 
@@ -36,6 +38,11 @@ The part-of-speech annotation is not perfect, and you could end up with adverbia
 
 ### De geschikte betekenis is helemaal anders.
 It could also be the case that this instance expresses a sense that was not included in the list provided, maybe because it's not frequent enough. Feel free to report that and provide your own definition.
+
+## Relevant context words
+You may choose as many as you see fit, although we probably won't look at more than three. Try to select them in order of importance. If you selected 'geen' as sense tag, and you want to click on words that _confused_ you (none could have helped you), you may.
+
+Not all context words will contribute in the same way to your choice. Some may be stronger than others, or they may help for different reasons. If you want to report any of that, you may do it in the 'comments' section, but it's ok if you don't.
 
 ## About the comments section
 Comments are compulsory if you have selected the sense label "geen: Geen van bovenstande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
