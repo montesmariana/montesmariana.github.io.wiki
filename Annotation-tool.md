@@ -36,7 +36,7 @@ Sometimes 15 words to each side is not enough, because the difference is too sub
 ### Verkeerde woordsoort.
 The part-of-speech annotation is not perfect, and you could end up with adverbial cases of an adjective, or a noun when you are expecting a verb, etc. If the instance you are reading does not match the part-of-speech you are supposed to have, that's a reason not to assign a label.
 
-### De geschikte betekenis is helemaal anders.
+### De juiste betekenis ontbreekt.
 It could also be the case that this instance expresses a sense that was not included in the list provided, maybe because it's not frequent enough. Feel free to report that and provide your own definition.
 
 ## Relevant context words
@@ -45,7 +45,7 @@ You may choose as many as you see fit, although we probably won't look at more t
 Not all context words will contribute in the same way to your choice. Some may be stronger than others, or they may help for different reasons. If you want to report any of that, you may do it in the 'comments' section, but it's ok if you don't.
 
 ## About the comments section
-Comments are compulsory if you have selected the sense label "geen: Geen van bovenstande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
+Comments are compulsory if you have selected the sense label "geen: Geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
 
 If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be
 
@@ -66,3 +66,15 @@ Of course you may, that's up to you.
 
 ### Consulting other sources
 If you need to check the dictionary or look something up (maybe some word, idiom or encyclopaedic reference you're not familiar with?) please report it in the comments section. Even if it didn't really help.
+
+### Get help from your roomates
+Or friends, family, partners, classmates... **Please, don't**. This is individual work. This may seem at odds with the previous suggestion, but the point is _you assign senses, state your confidence and select the words relevant to you_. This is important for how we understand the results.
+
+If you think it's too much fun and you need to share it, you can still play around with the tool after you're done. Any non-registered users will have access to a 'guest' version.
+
+## Remember, this is not a test!
+There is no 'right answer', you will not be evaluated. This does not mean you can answer randomly. Please be honest and thorough, we count on you!
+
+Thank you for collaborating with us, we really appreciate your effort!
+
+If you want to give any (positive, negative, neutral...) feedback about your experience and about the tool, you're welcome to email me or leave a message in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository. You can contribute to a better interface for the future! 😃 
