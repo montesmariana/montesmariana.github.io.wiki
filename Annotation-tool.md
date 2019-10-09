@@ -1,6 +1,6 @@
 # Welcome to the [Annotation tool](http://montesmariana.github.io/Annotation/) wiki!
 
-[Here](link to video) you can find the video tutorial about how to use the Annotation tool.
+[Here](https://photos.app.goo.gl/eCtyUsi9GZr6DHmQ6) you can find the video tutorial about how to use the Annotation tool.
 
 On this page you can find some tips about the annotation process itself.
 
@@ -36,3 +36,26 @@ The part-of-speech annotation is not perfect, and you could end up with adverbia
 
 ### De geschikte betekenis is helemaal anders.
 It could also be the case that this instance expresses a sense that was not included in the list provided, maybe because it's not frequent enough. Feel free to report that and provide your own definition.
+
+## About the comments section
+Comments are compulsory if you have selected the sense label "geen: Geen van bovenstande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
+
+If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be
+
+## Work schedule
+We recommend dedicating around half an hour per day to the annotation process. It depends greatly on the difficulty of the particular item or particular instances, and sometimes you may feel your work going more smoothly or tougher, but in general sitting more than half an hour in front of your concordances may drive you crazy.
+
+### Whatever order you may like
+The order of your items and concordance lines is random, and you may walk through it as you like. We recommend skipping over the hardest ones and get the easiest ones done first, so you don't break your thinking flow too much with individual hard cases.
+
+### Correcting previous answers
+This is possible, but not strongly recommended. You can always change your mind regarding any of your answers, but avoid overthinking! You may start doubting all your linguistic knowledge and seeing nuances that are not really there. You _may_ want to go over fast answers, but beware of the madness that comes from looking too much into it.
+
+### Taking breaks
+You will need to breath and look at other stuff now and then. Sometimes, changing from one item to another is enough. Sometimes you need to go read something else, stand up, walk around. Especially if you are having trouble with some case, leaving it for a while and coming back with fresh eyes is key. Don't panic.
+
+### Listening to music while annotating
+Of course you may, that's up to you.
+
+### Consulting other sources
+If you need to check the dictionary or look something up (maybe some word, idiom or encyclopaedic reference you're not familiar with?) please report it in the comments section. Even if it didn't really help.
