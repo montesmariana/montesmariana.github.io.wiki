@@ -1,6 +1,6 @@
 # Welcome to the [Annotation tool](http://montesmariana.github.io/Annotation/) wiki!
 
-[Here](https://photos.app.goo.gl/eCtyUsi9GZr6DHmQ6) you can find the video tutorial about how to use the Annotation tool.
+[Here](https://photos.app.goo.gl/WYnXn6PDXsBpTUGo8) you can find the video tutorial about how to use the Annotation tool.
 
 On this page you can find some tips about the annotation process itself.
 
