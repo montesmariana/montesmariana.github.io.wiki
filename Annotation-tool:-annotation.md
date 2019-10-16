@@ -69,7 +69,7 @@ Of course you may, that's up to you.
 ### Consulting other sources
 If you needed to check the dictionary or look something up (maybe some word, idiom or encyclopaedic reference you're not familiar with?) it's ok, but please report it in the comments section. Even if it didn't really help.
 
-### Get help from your roomates
+### Get help from your roommates
 Or friends, family, partners, classmates... **Please, don't**. This is individual work. This may seem at odds with the previous suggestion, but the point is _you assign senses, state your confidence and select the words relevant to you_. This is important for how we understand the results.
 
 If you think it's too much fun and you need to share it, you can still play around with the tool after you're done. Any non-registered users will have access to a 'guest' version.
