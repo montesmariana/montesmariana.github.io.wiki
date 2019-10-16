@@ -1,10 +1,6 @@
-# Welcome to the [Annotation tool](http://montesmariana.github.io/Annotation/) wiki!
-
-[Here](https://photos.app.goo.gl/WYnXn6PDXsBpTUGo8) you can find the video tutorial about how to use the Annotation tool.
-
 On this page you can find some tips about the annotation process itself.
 
-## Some basic terminology
+# Some basic terminology
 _items_: Are the types or lemmas you will be annotating. For instance, if you have to annotate instances of _heet_ (which could take forms such as _heet_ or _hete_), your item/lemma will be _heet_. Your items will be adjectives, verbs and nouns: at least 3 nouns, 4 adjectives and 4 verbs, plus one more noun, adjective or verb.
 
 _instance_: An individual occurrence of the item you are annotating.
@@ -17,7 +13,7 @@ _confidence rating_ (zekerheid): Star rating on how confident you are on your se
 
 _relevant context words_: Words in the context of your target that helped you select a sense label.
 
-## Assigning sense labels (_betekenislabels_) and confidence (_zekerheid_) to the concordance lines.
+# Assigning sense labels (_betekenislabels_) and confidence (_zekerheid_) to the concordance lines.
 Below each concordance line you have a group of buttons with labels on them. By clicking on one of these buttons you assign a sense label to the _target item_ you are annotating.
 
 The sense of the target in context may fit more or less in the category of a sense label. If the sense of the target is a good fit with a sense, you can show that by assigning a high confidence level. If it fits with a sense but not properly, or you think you might need more context, or that you have to stretch that definition a bit, you may show that by assigning a low confidence level. You can also explain what bothers you in the answers section.
@@ -44,14 +40,14 @@ The part-of-speech annotation is not perfect, and you could end up with adverbia
 ### De juiste betekenis ontbreekt.
 It could also be the case that this instance expresses a sense that was not included in the list provided, maybe because it's not frequent enough. Feel free to report that and provide your own definition.
 
-## Relevant context words
+# Relevant context words
 You may choose as many as you see fit, although we probably won't look at more than three. Try to select them in order of importance. If you selected 'geen' as sense tag, and you want to click on the words that helped you decide that no other sense tag was appropriate (even if they helped by confusing you), go ahead.
 
 If you really can't pinpoint a useful context word, you can also report that. It would be helpful for us if you could comment on what guided you instead.
 
 Not all context words will contribute in the same way to your choice. Some may be stronger than others, or they may help for different reasons. If you want to report any of that, you may do it in the 'comments' section, but it's ok if you don't.
 
-## About the comments section
+# The comments section
 Comments are compulsory if you have selected the sense label "geen: Geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
 
 If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be. If something doesn't work as it should, either report it by email or in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository.
