@@ -9,7 +9,7 @@ _items_: Are the types or lemmas you will be annotating. For instance, if you ha
 
 _instance_: An individual occurrence of the item you are annotating.
 
-_concordance line_ (voorbeeld): A line including the instance of the item you are annotating (your _target_), plus 15 words/punctuation marks to the left or right (unless the limits or the file fall in between). The _target instance_ will be highlighted in color and bold.
+_concordance line_ (voorbeeld): A line including the instance of the item you are annotating (your _target_), plus 15 words/punctuation marks to the left or right (unless the limits or the source file fall in between). The _target instance_ will be highlighted in color and bold.
 
 _sense labels_ (betekenislabels): Labels with definitions on which you click to assign a certain sense to the instance you are annotating.
 
