@@ -42,6 +42,8 @@ It could also be the case that this instance expresses a sense that was not incl
 ## Relevant context words
 You may choose as many as you see fit, although we probably won't look at more than three. Try to select them in order of importance. If you selected 'geen' as sense tag, and you want to click on the words that helped you decide that no other sense tag was appropriate (even if they helped by confusing you), go ahead.
 
+If you really can't pinpoint a useful context word, you can also report that. It would be helpful for us if you could comment on what guided you instead.
+
 Not all context words will contribute in the same way to your choice. Some may be stronger than others, or they may help for different reasons. If you want to report any of that, you may do it in the 'comments' section, but it's ok if you don't.
 
 ## About the comments section
