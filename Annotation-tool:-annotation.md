@@ -61,7 +61,7 @@ The order of your items and concordance lines is random, and you may walk throug
 This is possible, but not strongly recommended. You can always change your mind regarding any of your answers, but avoid overthinking! You may start doubting all your linguistic knowledge and seeing nuances that are not really there. You _may_ want to go over fast answers, but beware of the madness that comes from looking too much into it.
 
 ### Taking breaks
-You will need to breath and look at other stuff now and then. Sometimes, changing from one item to another is enough. Sometimes you need to go read something else, stand up, walk around. Especially if you are having trouble with some case, leaving it for a while and coming back with fresh eyes is key. Don't panic.
+You will need to breathe and look at other stuff now and then. Sometimes, changing from one item to another is enough. Sometimes you need to go read something else, stand up, walk around. Especially if you are having trouble with some case, leaving it for a while and coming back with fresh eyes is key. Don't panic.
 
 ### Listening to music while annotating
 Of course you may, that's up to you.
