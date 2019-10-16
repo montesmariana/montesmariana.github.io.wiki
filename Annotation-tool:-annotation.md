@@ -22,6 +22,11 @@ Below each concordance line you have a group of buttons with labels on them. By 
 
 The sense of the target in context may fit more or less in the category of a sense label. If the sense of the target is a good fit with a sense, you can show that by assigning a high confidence level. If it fits with a sense but not properly, or you think you might need more context, or that you have to stretch that definition a bit, you may show that by assigning a low confidence level. You can also explain what bothers you in the answers section.
 
+## Literal/figurative
+Sometimes, the distinction between a literal and a figurative sense of a term is straightforward. Taking English examples, _cold_ is literal in _I like swimming in **cold** water_ and metaphorical in _That was a **cold** response_. You can see that in the first case the object is physical and can have a certain temperature, while in the second it's abstract and couldn't possibly change in temperature. But there are other, more challenging cases, such as _You really have **cold** blood_, where the object _could_ technically have a physical change in temperature but here is taken metaphorically. What should you do then, if it's the adjective you are analyzing?
+
+> **When your target has a literal meaning _within_ a figurative expression, tag it as literal. You may report the figurative expression in the comments section.**
+
 ## I don't know what sense to assign.
 This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and send it to mariana.montes@kuleuven.be precising which item is giving you trouble).
 
