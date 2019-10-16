@@ -49,7 +49,7 @@ Not all context words will contribute in the same way to your choice. Some may b
 ## About the comments section
 Comments are compulsory if you have selected the sense label "geen: Geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
 
-If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be
+If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be. If something doesn't work as it should, either report it by email or in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository.
 
 ## Work schedule
 We recommend dedicating around half an hour per day to the annotation process. It depends greatly on the difficulty of the particular item or particular instances, and sometimes you may feel your work going more smoothly or tougher, but in general sitting more than half an hour in front of your concordances may drive you crazy.
