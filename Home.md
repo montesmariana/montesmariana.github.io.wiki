@@ -16,4 +16,4 @@ Some questions may not come up until you've started working.
 
 [Here](https://github.com/montesmariana/montesmariana.github.io/wiki/Technical-FAQ) there are some technical issues you might want to refresh.
 
-I will update these articles as questions come up that could interest everyone. Feel free to send me any questions to mariana.montes@kuleuven.be or post the issues in the [issue section](https://github.com/montesmariana/montesmariana.github.io/issues) of this wiki.
+I will update these articles as questions come up that could interest everyone. Feel free to [send me](mailto:mariana.montes@kuleuven.be) any questions or post the issues in the [issue section](https://github.com/montesmariana/montesmariana.github.io/issues) of this wiki.
