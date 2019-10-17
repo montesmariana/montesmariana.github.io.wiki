@@ -19,6 +19,16 @@ Below each concordance line you have a group of buttons with labels on them. By 
 The sense of the target in context may fit more or less in the category of a sense label. If the sense of the target is a good fit with a sense, you can show that by assigning a high confidence level. If it fits with a sense but not properly, or you think you might need more context, or that you have to stretch that definition a bit, you may show that by assigning a low confidence level. You can also explain what bothers you in the answers section.
 
 ## Literal/figurative
+
+For some sets of definitions, we add an extra button for figurative readings, while for others we don't. That may be because the figurative reading is not expected to be very frequent, or because the difference between that sense and other senses is more relevant. In this subsection I answered some questions that may come up, first in the case of finding a figurative instance but not having a sense label for it, and then for when you do have a figurative sense label (read it anyways!).
+
+### I think this example is figurative but the option is not among the sense labels
+If you can identify that the sense of that example _derives_ or is strongly related to one of the sense labels, but just in a figurative sense, choose that sense label. You may specify in the comments that it's actually figurative. 
+
+If you can't find a link between the sense of this example and any of the given sense labels, "geen van bovenstaande" is your friend. Please define shortly what you think would be more appropriate in this case.
+
+### There is a figurative sense label (but it's not so straightforward...)
+
 Sometimes, the distinction between a literal and a figurative sense of a term is straightforward. Taking English examples, _cold_ is literal in _I like swimming in **cold** water_ and metaphorical in _That was a **cold** response_. You can see that in the first case the object is physical and can have a certain temperature, while in the second it's abstract and couldn't possibly change in temperature. But there are other, more challenging cases, such as _You really have **cold** blood_, where the object _could_ technically have a physical change in temperature but here is taken metaphorically. What should you do then, if it's the adjective you are analyzing?
 
 > **When your target has a literal meaning _within_ a figurative expression, tag it as literal. You may report the figurative expression in the comments section.**
@@ -26,7 +36,7 @@ Sometimes, the distinction between a literal and a figurative sense of a term is
 ## I don't know what sense to assign.
 This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and send it to mariana.montes@kuleuven.be precising which item is giving you trouble).
 
-But if it happens only now and then, it's ok. Annotation is hard and definitions can't cover all of our language use, it's part of the task. Still, this could happen for a number of reasons and we would like to know what's on your mind when you click on "geen: Geen van bovenstaande". Keep in mind that the confidence rating still counts: the more certain you are that none of the previous sense labels apply, the higher rating you should give.
+But if it happens only now and then, it's ok. Annotation is hard and definitions can't cover all of our language use, it's part of the task. Still, this could happen for a number of reasons and we would like to know what's on your mind when you click on "geen van bovenstaande". Keep in mind that the confidence rating still counts: the more certain you are that none of the previous sense labels apply, the higher rating you should give.
 
 ### Ik twijfel tussen meerdere opties.
 It could be the case that a certain instance merges two or more senses, or that it lies in between. Just comment between which senses you are doubting.
@@ -48,6 +58,6 @@ If you really can't pinpoint a useful context word, you can also report that. It
 Not all context words will contribute in the same way to your choice. Some may be stronger than others, or they may help for different reasons. If you want to report any of that, you may do it in the 'comments' section, but it's ok if you don't.
 
 # The comments section
-Comments are compulsory if you have selected the sense label "geen: Geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
+Comments are compulsory if you have selected the sense label "geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
 
 If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be. If something doesn't work as it should, either report it by email or in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository.
