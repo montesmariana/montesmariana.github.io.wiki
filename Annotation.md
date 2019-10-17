@@ -34,7 +34,7 @@ Sometimes, the distinction between a literal and a figurative sense of a term is
 > **When your target has a literal meaning _within_ a figurative expression, tag it as literal. You may report the figurative expression in the comments section.**
 
 ## I don't know what sense to assign.
-This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and send it to mariana.montes@kuleuven.be precising which item is giving you trouble).
+This shouldn't happen often. If you feel it's the case quite a number of times, please contact me as soon as possible (download your file and [mail me](mailto:mariana.montes@kuleuven.be) precising which item is giving you trouble).
 
 But if it happens only now and then, it's ok. Annotation is hard and definitions can't cover all of our language use, it's part of the task. Still, this could happen for a number of reasons and we would like to know what's on your mind when you click on "geen van bovenstaande". Keep in mind that the confidence rating still counts: the more certain you are that none of the previous sense labels apply, the higher rating you should give.
 
@@ -60,4 +60,4 @@ Not all context words will contribute in the same way to your choice. Some may b
 # The comments section
 Comments are compulsory if you have selected the sense label "geen van bovenstaande", but you can fill them in any case. If something springs to mind about the annotation process in a particular instance, if you want to add nuance to your answer, you can always add it in the comments section. Keep in mind that if you change your mind about the sense label, your previous answer will be erased.
 
-If you have general comments about the app, or anything that goes beyond the individual instance, please communicate it by email to mariana.montes@kuleuven.be. If something doesn't work as it should, either report it by email or in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository.
+If you have general comments about the app, or anything that goes beyond the individual instance, please [mail me](mailto:mariana.montes@kuleuven.be). If something doesn't work as it should, either report it by email or in the [issues section](https://github.com/montesmariana/montesmariana.github.io/issues) of this repository.
