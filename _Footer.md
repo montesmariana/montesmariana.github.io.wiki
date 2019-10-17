@@ -1,0 +1,1 @@
+The annotation tool and the wiki were created by [Mariana Montes](http://montesmariana.github.io) as part of her PhD project in the C1 Nephological Semantics Project of KU Leuven. Any questions may be sent to [mariana.montes@kuleuven.be](mailto:mariana.montes@kuleuven.be).
