@@ -6,7 +6,7 @@ On this site you will find a number of articles to help you go through the Seman
 
 [This article](https://github.com/montesmariana/montesmariana.github.io/wiki/Organizing-my-work) gives you some general tips about how to approach this work. I recommend reading it at the beginning.
 
-[This tutorial video](https://photos.google.com/search/_tra_/photo/AF1QipMQI5zfMt0LO-c-0EM1Vaic3ogQPiyV8aVPQbVp) shows you how to use the interface.
+[This tutorial video](https://photos.app.goo.gl/GmFC1CfuYeXrwZxr7) shows you how to use the interface.
 
 # After starting
 
