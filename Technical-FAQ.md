@@ -12,7 +12,7 @@ Initially, in your browser. There is backup in your Local Storage (in your brows
 When you "save" your file, you are actually downloading it. It will show up in whatever your directory your browser leaves your downloads (as default, "Downloads"). Try to keep track of where you saved it and under which name, to make sure you open the last version when you go back to work.
 
 ### BROWSER COMPATIBILITY
-There is a bug in Microsoft Edge that doesn't let it read the file you want to download. I will try to find a workaround, but until then, please try to use another browser. Try to download your file before working, too, to check that it works, in case there is a similar issue with other broswers. Chrome and Firefox should be ok.
+There was an issue with Microsoft Edge and how the files were downloaded. On October 21 (around 16:44) I changed how the files are downloaded and it should have a better browser compatibility.
 
 ### What's the name of the saved file?
 The file will be named after your username, e.g. mariana.montes.json. However, if you use Chrome in the default version, every time you save/download your file it will add a new version ("mariana.montes.json (1)", "mariana.montes.json (2)"...), which can be annoying. [This site](https://windowsreport.com/download-overwrite-existing-files/) explains how to change the settings in Chrome so you are asked for confirmation and you can change both the directory and the file name to avoid these multiple versions, like in the tutorial video.
