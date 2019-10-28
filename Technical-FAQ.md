@@ -21,8 +21,10 @@ The file will be named after your username, e.g. mariana.montes.json. However, i
 That doesn't matter. Whether it has a (1) or (2) or whatever at the end, or if you changed it to a more explanatory name for yourself ("progress.json", "final.json", "imdone.json"...), the tool doesn't care. Just don't modify the contents.
 What the tool will look at is whether the user as saved *in the file content* matches the username from the login.
 
-## I opened a file and now I can't tag relevant context words
-This is a [known bug](https://github.com/montesmariana/montesmariana.github.io/issues/1) that I have no idea how to fix, but there is a workaround. You can either refresh the page (disregard the warning, the browser should remember what you just uploaded) or go to a different item and back to the one you want to tag. The problem should be gone now.
+## Relevant context words not registered
+(This normally happens right after uploading a file)
+THIS BUG WAS FIXED as of October 28. If you find it again, try the solution below but also report it via mail, please!
+Workaround: You can either refresh the page (disregard the warning, the browser should remember what you just uploaded) or go to a different item and back to the one you want to tag. The problem should be gone now.
 
 ## I lost my file, do I have to start over?!
 Not necessarily. As a backup, your browser stores the information you have been changing. As long as you stay on the same browser and don't erase the cache, it should be enough to keep your data safe. But don't relay too much on it, download every time you stop working. There is no other backup.
